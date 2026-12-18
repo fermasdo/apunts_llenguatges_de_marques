@@ -12,7 +12,11 @@ El contingut està pensat per a l'alumnat i s'organitza en unitats, reptes i rec
 
 ## Instal·lació local
 
+Des de l'arrel del repositori, entra a la subcarpeta del projecte. Les ordres
+següents del README s'executen des de `Web Apunts/`:
+
 ```bash
+cd "Web Apunts"
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
@@ -71,7 +75,7 @@ El guió `scripts/captura-unitat-2.mjs` fixa l'amplària i l'altura de cada view
 - `mkdocs.yml`: navegació, tema i extensions.
 - `hooks/last_update.py`: data de l'últim commit al peu global.
 - `requirements.in` i `requirements.txt`: dependències directes i bloqueig reproduïble.
-- `.github/workflows/docs.yml`: validació i publicació en GitHub Pages.
+- `../.github/workflows/docs.yml`: validació i publicació en GitHub Pages, a l'arrel del repositori.
 
 No publiques dades personals, qualificacions, credencials ni normativa sense verificar-ne la font oficial.
 

@@ -60,19 +60,24 @@ Un **repte** combina coneixements de diverses unitats per obtindre un resultat v
 
 **Unitat:** 6, amb reutilització del projecte web.
 
-**Objectiu:** distribuir actualitzacions d'un catàleg amb un feed interoperable.
+**Objectiu:** publicar individualment, en un lloc propi accessible, les actualitzacions d'un catàleg mitjançant un feed interoperable.
 
-**Punt de partida:** quatre novetats publicades en pàgines HTML. Si no hi ha servidor, usa `https://example.org/` com a domini reservat i explica que és una simulació.
+**Punt de partida:** el teu projecte web fictici i el treball del minirepte de la [unitat 6](../unitats/06-sindicacio.md#minirepte-canal-individual-de-novetats). Crea i publica quatre pàgines HTML pròpies, una per cada novetat fictícia. No inclogues dades personals ni credencials: no cal publicar el teu nom ni cap altra dada personal. Pots triar l'espai de publicació; no s'exigix cap plataforma ni registre concrets. No es tracta de publicar un feed col·lectiu d'estos apunts.
 
-**Producte observable:** feed RSS, enllaç al feed des de la portada i registre de validació.
+**Producte observable:** almenys quatre pàgines publicades, el teu feed RSS publicat, un enllaç visible al feed des de la portada i un registre de comprovacions amb les URL reals i els resultats.
+
+Partint del minirepte, incorpora les novetats que falten i substituïx les URL `.example` per les del teu lloc. Publica el feed i les pàgines corresponents. Comprova l'enllaç de la portada i cada pàgina sense iniciar sessió; valida la URL pública del feed o el XML obtingut d'ella i consulta la URL publicada en un lector. Des del lector, obri cada entrada i verifica que arriba a la seua pàgina. Anota en el registre l'eina i el resultat de cada comprovació, inclosos els errors i les correccions.
 
 **Criteris d'èxit:**
 
-- canal amb títol, URL absoluta i descripció;
-- quatre `item` amb `guid` únic i estable, data amb zona horària i resum;
+- canal amb títol, URL absoluta real del lloc i descripció;
+- almenys quatre `item`, cadascun amb títol, `link` absolut a la pàgina pròpia publicada corresponent, `guid` únic i estable igual al `link`, data possible amb dia de la setmana coherent i zona horària `GMT`, i resum;
+- URL `.example` dels exemples substituïdes per les URL reals del teu lloc; portada, feed i pàgines de les entrades comprovats en un navegador sense sessió iniciada;
 - XML ben format verificat localment;
-- comprovació amb un validador de feeds quan hi haja connexió;
+- comprovació amb un validador de feeds i lectura del feed publicat en un lector, amb resultat registrat; cada enllaç obert des del lector conduïx a la pàgina corresponent, i s'ha provat d'editar una descripció sense canviar el `guid`;
 - estratègia escrita per no duplicar entrades en actualitzacions futures.
+
+**Contingència provisional:** si un problema tècnic impedix publicar o completar una prova, consulta el professorat i prepara els fitxers localment amb contingut fictici i URL simulades sota `.example`. Indica clarament que és una simulació, registra el problema i les proves fetes i deixa pendents la publicació, les URL reals i les comprovacions remotes que no hages pogut fer. La simulació local no equival a una publicació; quan es resolga el problema, publica i completa les comprovacions.
 
 ## Repte 4. Integració de sistemes
 
